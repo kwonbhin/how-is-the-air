@@ -989,6 +989,15 @@
       "row_count_after": 81,
       "stored_value": 26.7,
       "record_date": "2026-12-02"
+    },
+    {
+      "at": "2026-12-03T17:22:24.621Z",
+      "status": "ok",
+      "newRowAdded": true,
+      "row_count_before": 81,
+      "row_count_after": 82,
+      "stored_value": 49.5,
+      "record_date": "2026-12-04"
     }
   ]
 }
