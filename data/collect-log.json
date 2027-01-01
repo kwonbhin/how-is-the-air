@@ -1250,6 +1250,15 @@
       "row_count_after": 110,
       "stored_value": 5.4,
       "record_date": "2027-01-01"
+    },
+    {
+      "at": "2027-01-01T21:44:44.337Z",
+      "status": "ok",
+      "newRowAdded": true,
+      "row_count_before": 110,
+      "row_count_after": 111,
+      "stored_value": 11,
+      "record_date": "2027-01-02"
     }
   ]
 }
